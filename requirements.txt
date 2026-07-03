@@ -1,0 +1,36 @@
+# ============================================================
+# MACHINE LEARNING / DEEP LEARNING / COMPUTER VISION CURRICULUM
+# ============================================================
+# Install with: pip install -r requirements.txt
+# Or using uv:    uv pip install -r requirements.txt
+# ============================================================
+
+# --- Core Scientific Computing ---
+numpy>=1.24,<2.0
+scipy>=1.10
+pandas>=1.5
+
+# --- Visualization ---
+matplotlib>=3.7
+seaborn>=0.12
+
+# --- Machine Learning (classical) ---
+scikit-learn>=1.2
+
+# --- Deep Learning ---
+torch>=2.0
+torchvision>=0.15
+
+# --- Computer Vision ---
+opencv-python>=4.8
+Pillow>=9.5
+albumentations>=1.3
+
+# --- Utilities ---
+tqdm>=4.65
+einops>=0.6
+tensorboard>=2.13
+
+# --- Jupyter (optional, for exploration) ---
+jupyter>=1.0
+ipykernel>=6.25
